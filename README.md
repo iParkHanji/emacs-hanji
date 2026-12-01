@@ -16,7 +16,7 @@ The same palette is available for terminals, Neovim, LaTeX and other tools in [c
 
 On Emacs 29 or later:
 
-    (package-vc-install "https://github.com/iParkHanji/emacs-hanji")
+    (package-vc-install '(hanji-themes :url "https://github.com/iParkHanji/emacs-hanji"))
     (load-theme 'hanji-dark t)
 
 An installed package needs no path setup: its autoloads add its folder to `custom-theme-load-path`.
