@@ -10,7 +10,7 @@ The same palette is available for terminals, Neovim, LaTeX and other tools in [c
 ## Requirements
 
 - Emacs 28.1 or later.
-- Modus Themes 5.2 or later, on `load-path`. A package install fetches the `modus-themes` package from GNU ELPA as a dependency. With a clone, install `modus-themes` from GNU ELPA (`M-x package-install RET modus-themes`), or on Emacs 31, which ships Modus Themes 5.2, add Emacs's own themes folder to `load-path` as shown below. Modus Themes is GPL-3.0-or-later and is not included here.
+- Modus Themes 5.2 or later. A package install fetches it from GNU ELPA. With a clone, install it with `M-x package-install RET modus-themes`, or on Emacs 31 use the bundled copy by adding Emacs's themes folder to `load-path`, as shown below. Emacs 28 to 30 bundle older versions, so use the GNU ELPA package there. Modus Themes is GPL-3.0-or-later and is not included here.
 
 ## Install
 
