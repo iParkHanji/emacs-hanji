@@ -78,6 +78,7 @@
      (bg-hover      "#3E3A38")
      (bg-hover-secondary "#2E2C2A")
      (bg-hl-line    "#262422")
+     (bg-popup      "#262422")
 
      ;; Diff backgrounds
      (bg-added                 "#1E2E1E")
@@ -89,6 +90,7 @@
      (bg-changed               "#2E2E1E")
      (bg-changed-faint         "#262619")
      (bg-changed-refine        "#4A4A2A")
+     (bg-diff-context          "#262422")
 
      ;; Subtle backgrounds for regions, prompts
      (bg-red-subtle            "#3A1C1C")

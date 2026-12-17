@@ -55,4 +55,17 @@ package's autoloads must add it to `custom-theme-load-path'."
               (should (file-equal-p (file-name-directory found) dir)))))
       (delete-directory dir t))))
 
+(ert-deftest hanji-dark-warm-diff-and-popup-backgrounds ()
+  (mapc #'disable-theme custom-enabled-themes)
+  (load-theme 'hanji-dark t)
+  (should (equal (cadr (assq 'bg-diff-context hanji-themes-dark-palette)) "#262422"))
+  (should (equal (cadr (assq 'bg-popup hanji-themes-dark-palette)) "#262422"))
+  (let* ((settings (get 'hanji-dark 'theme-settings))
+         (entry (seq-find (lambda (s)
+                            (and (eq (car s) 'theme-face)
+                                 (eq (cadr s) 'magit-diff-context-highlight)))
+                          settings))
+         (attrs (cdar (nth 3 entry))))
+    (should (equal (plist-get attrs :background) "#262422"))))
+
 (ert-run-tests-batch-and-exit)
